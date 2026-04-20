@@ -1,15 +1,15 @@
 # Hyperbolic-GNNs
 Hyperbolic GNNs for node classification
 
-This implementation is a template for GNN node classification, using hyperbolic embeddings and graph attention node updates.  
+This implementation should be taken as a template for GNN node classification, using hyperbolic embeddings and graph attention node updates.  
 
     DISCLAIMER:
     The current implementation is built around medical triage recommendation 
-    and is missing the connection with the data structure due to IP protection reasons.
+    and is missing the connection with the data structure due to IP protection.
 
 Main scope of the model:
 
-Given a patient (or group of patients) with a set of reported symptoms and a ranking of possible diseases, the model predicts a triage recommendation for each patient. 
+Given a patient (or group of patients) with a set of reported evidences (symptoms) and a ranking of possible diseases, the model predicts a triage recommendation for each patient. 
 
 
 The current GNN approach combines ideas from two publications:
@@ -21,8 +21,8 @@ The current GNN approach combines ideas from two publications:
 
 Why Hyperbolic GNNs?
 
-It has been shown that using node embeddings into hyperbolic space preserves
-intrinsic graph hierarchical structures with low dimensional embeddings ([Nickel & Kiela, 2017](https://arxiv.org/abs/1705.08039))  
+It has been shown that using node embeddings into hyperbolic space enables low dimensionality while preserving
+intrinsic graph hierarchical structures ([Nickel & Kiela, 2017](https://arxiv.org/abs/1705.08039))  
 
 Graph structure and model details:
 
